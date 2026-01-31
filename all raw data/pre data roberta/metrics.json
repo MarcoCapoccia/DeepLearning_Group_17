@@ -1,0 +1,7 @@
+{
+  "best_metric": 0.9491288295525728,
+  "best_checkpoint": "outputs/agnews__roberta-base/checkpoint-33750",
+  "total_epochs": 7,
+  "total_steps": 47250,
+  "early_stopped": true
+}

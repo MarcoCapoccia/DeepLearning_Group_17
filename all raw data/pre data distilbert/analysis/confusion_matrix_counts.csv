@@ -1,0 +1,6 @@
+"# Confusion matrix (counts). Rows=true labels, columns=predicted labels."
+true_label,pred_World,pred_Sports,pred_Business,pred_Sci/Tech
+World,1812,14,33,41
+Sports,13,1877,4,6
+Business,57,13,1694,136
+Sci/Tech,28,9,89,1774

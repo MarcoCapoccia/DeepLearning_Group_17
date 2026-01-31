@@ -1,0 +1,6 @@
+"# Row-normalized confusion matrix. Rows=true labels, columns=predicted labels. Each row sums to 1.0."
+true_label,pred_World,pred_Sports,pred_Business,pred_Sci/Tech
+World,0.957895,0.003158,0.020000,0.018947
+Sports,0.008947,0.986316,0.003158,0.001579
+Business,0.022105,0.003684,0.922105,0.052105
+Sci/Tech,0.012632,0.004211,0.053158,0.930000

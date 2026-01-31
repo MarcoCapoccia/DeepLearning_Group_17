@@ -1,0 +1,7 @@
+{
+  "best_metric": 0.942820537352257,
+  "best_checkpoint": "outputs/agnews__distilbert-base-uncased/checkpoint-13500",
+  "total_epochs": 4,
+  "total_steps": 27000,
+  "early_stopped": true
+}

@@ -1,0 +1,6 @@
+# Row-normalized confusion matrix (rows sum to 1.0)
+true/pred,World,Sports,Business,Sci/Tech
+World,0.812105,0.051053,0.062632,0.074211
+Sports,0.003158,0.966316,0.003684,0.026842
+Business,0.016316,0.025789,0.721053,0.236842
+Sci/Tech,0.012105,0.006842,0.021053,0.960000
